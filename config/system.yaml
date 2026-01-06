@@ -1,0 +1,27 @@
+building:
+  name: Test Facility A
+  location: Parsippany, NJ
+
+devices:
+  - id: SD-01
+    type: smoke_detector
+    location: Floor 1 - Lobby
+    status: normal
+
+  - id: HD-01
+    type: heat_detector
+    location: Floor 2 - Server Room
+    status: normal
+
+  - id: CP-01
+    type: control_panel
+    location: Main Electrical Room
+    status: offline
+
+thresholds:
+  smoke_ppm_alarm: 150
+  heat_celsius_alarm: 70
+
+logging:
+  level: INFO
+  output: logs/system.log
